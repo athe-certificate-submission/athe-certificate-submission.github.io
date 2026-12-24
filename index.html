@@ -14,12 +14,12 @@ var RECORDS=[
 function norm(s){return (s||"").trim().toUpperCase().replace(/\s+/g," ")}
 function show(rec){var r=document.getElementById("r");r.style.display="block";
  if(rec){r.className="result ok";r.innerHTML="<h3>✓ Certificate Verified</h3>"+
-  "<div class=row><b>Candidate Name</b>""<span>"++rec.name+"</span>""</div>"+
-  "<div class=row><b>Date Issued</b>""<span>"++rec.date+"</span>""</div>"+
-  "<div class=row><b>Certificate Number</b>""<span>"++rec.certRef+"</span>""</div>"+
-  "<div class=row><b>Learner Number</b>""<span>"++rec.learnerRef+"</span>""</div>"+
-  "<div class=row><b>Centre</b>""<span>"++rec.centre+"</span>""</div>"+
-  "<div class=row><b>Qualification</b>""<span>"++rec.qualification+"</span>""</div>";}
+  "<div class=row><b>Candidate Name</b><span>"+rec.name+"</span></div>"+
+  "<div class=row><b>Date Issued</b><span>"+rec.date+"</span></div>"+
+  "<div class=row><b>Certificate Number</b><span>"+rec.certRef+"</span></div>"+
+  "<div class=row><b>Learner Number</b><span>"+rec.learnerRef+"</span></div>"+
+  "<div class=row><b>Centre</b><span>"+rec.centre+"</span></div>"+
+  "<div class=row><b>Qualification</b><span>"+rec.qualification+"</span></div>";}
  else{r.className="result bad";r.innerHTML="<h3>Certificate Not Found</h3><p>No record matches the details entered. Please check and try again.</p>";}}
 document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
  var n=norm(document.getElementById("name").value),d=document.getElementById("date").value.trim();
